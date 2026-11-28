@@ -1,0 +1,64 @@
+/* "Collapsing the stack" layer diagram: two columns of stacked layers.
+   Built in plain HTML rather than a mermaid block-beta diagram — mermaid's
+   block-beta auto-sizing measures each label once and doesn't re-measure
+   after applying bold/class styles, so it undersizes the box and clips the
+   label text against the right edge. Colors follow the same adaptive
+   currentColor/slidev-theme-primary pattern as .two-cols-header so it
+   transitions with light/dark mode, unlike mermaid's own cards (which are
+   intentionally pinned light — see setup/mermaid.ts). */
+.stack-diagram {
+  @apply grid grid-cols-2 gap-6 mt-4;
+}
+
+.stack-diagram .stack-col {
+  @apply rounded-lg shadow-lg p-4 flex flex-col gap-2.5;
+  background: color-mix(in srgb, var(--slidev-theme-primary, #04d5e7) 6%, transparent);
+  border: 1px solid color-mix(in srgb, currentColor 10%, transparent);
+  backdrop-filter: blur(6px);
+  box-shadow: 0 12px 32px -16px color-mix(in srgb, var(--brand-blue) 35%, transparent);
+}
+
+.stack-diagram .stack-title {
+  @apply text-center font-700 mb-1;
+}
+
+.stack-diagram .stack-layer {
+  @apply flex items-center justify-center text-center rounded-lg py-3 px-4;
+  flex: 1;
+  background: color-mix(in srgb, var(--slidev-theme-primary, #04d5e7) 12%, transparent);
+  border: 1px solid color-mix(in srgb, var(--brand-blue) 50%, transparent);
+}
+
+.stack-diagram.stack-cols-3 {
+  @apply grid-cols-3 gap-4;
+}
+
+.stack-diagram.stack-cols-3 .stack-col {
+  @apply p-3 gap-2;
+}
+
+.stack-diagram.stack-cols-3 .stack-layer {
+  @apply py-2 px-3 text-base leading-tight;
+}
+
+/* Row variant: one horizontal band per layer, titled on the left.
+   Used where mermaid's layout engine stacks unconnected nodes unevenly. */
+.stack-diagram.stack-rows {
+  @apply grid-cols-1 gap-3;
+}
+
+.stack-diagram.stack-rows .stack-col {
+  @apply flex-row items-stretch gap-3 py-3;
+}
+
+.stack-diagram.stack-rows .stack-title {
+  @apply w-40 shrink-0 self-center text-left mb-0 text-sm leading-tight;
+}
+
+.stack-diagram.stack-rows .stack-layer {
+  @apply flex-col gap-0.5 py-2 px-3 text-base leading-tight;
+}
+
+.stack-diagram.stack-rows .stack-arrow {
+  @apply shrink-0 self-center opacity-60;
+}

@@ -1,0 +1,63 @@
+Copyright (c) 2026 Tyler Benfield
+
+This repository uses two licenses. Code is licensed under the MIT License.
+All other original material is licensed under CC BY 4.0. The exclusions
+below override both.
+
+
+1. Code: MIT License
+
+"Code" means:
+
+  - source code, scripts, styles, and configuration files, including those
+    in demo/, scripts/, components/, snippets/, and theme/
+  - code blocks and inline code in slides, speaker notes, and documentation
+
+Portions of theme/ are derived from Slidev software. The copyright and
+permission notice in theme/LICENSE applies to those portions.
+
+
+2. Content: Creative Commons Attribution 4.0 International (CC BY 4.0)
+
+"Content" means all other original material. This includes slide text,
+speaker notes, the outline, documentation, diagrams, and demo recordings.
+
+The full license text is available at:
+https://creativecommons.org/licenses/by/4.0/legalcode
+
+
+3. Exclusions
+
+Neither license above applies to the following material. It remains subject
+to the rights and terms of its respective owners.
+
+  - Prisma names, logos, and brand assets, which are owned by Prisma,
+    including public/prisma/ and theme/public/prisma-logo.svg
+  - other third-party names, logos, and trademarks
+  - memes, GIFs, and other third-party media, whether stored in this
+    repository or linked from it, including public/fork_meme.jpg and
+    public/where_meme.jpg
+  - the photograph of Tyler Benfield in public/me.webp
+  - the Slidev agent skill in .agents/skills/slidev/
+  - any other material marked as belonging to a third party
+
+
+MIT License
+
+Permission is hereby granted, free of charge, to any person obtaining a copy
+of this software and associated documentation files (the "Software"), to deal
+in the Software without restriction, including without limitation the rights
+to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
+copies of the Software, and to permit persons to whom the Software is
+furnished to do so, subject to the following conditions:
+
+The above copyright notice and this permission notice shall be included in all
+copies or substantial portions of the Software.
+
+THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
+IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
+FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
+AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
+LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
+OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
+SOFTWARE.
