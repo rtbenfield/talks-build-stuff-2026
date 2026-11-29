@@ -1,0 +1,19 @@
+/* Code block surface for the Prisma syntax theme. Slidev ignores the Shiki
+   theme's background, so these must match the palettes in setup/shiki.ts. */
+:root {
+  --slidev-code-background: #f5f5f5;
+  --slidev-code-foreground: #262626;
+  --prisma-code-muted: #646567;
+}
+
+html.dark {
+  --slidev-code-background: #171717;
+  --slidev-code-foreground: #ededed;
+  --prisma-code-muted: #a1a1a1;
+}
+
+/* Slidev's default line numbers are too faint to read when projected.
+   The doubled class outranks Slidev's dark mode selector. */
+.slidev-code-line-numbers.slidev-code-line-numbers .slidev-code code .line::before {
+  color: var(--prisma-code-muted);
+}
