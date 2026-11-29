@@ -98,7 +98,20 @@ Some apps see more benefits, others aren't suitable
 
 ---
 layout: about-me
+name: Tyler Benfield
+role: Platform Architect
+image: /me.webp
+imageAlt: Tyler Benfield headshot in front of snow covered alps
 ---
+
+<div class="flex items-center gap-2"><carbon:logo-x /> rtbenfield</div>
+<div class="flex items-center gap-2"><carbon:logo-bluesky /> rtbenfield.dev</div>
+<div class="flex items-center gap-2"><carbon:logo-linkedin /> tylerbenfield</div>
+
+<a href="https://tylerbenfield.dev/links" class="flex flex-col items-center !border-none">
+  <img alt="tylerbenfield.dev" class="w-50 rounded-lg" src="/qrcode_tylerbenfield.dev.png" />
+  <span class="mt-2">tylerbenfield.dev</span>
+</a>
 
 <!--
 Prisma hosts applications and databases using microVMs  
@@ -126,7 +139,7 @@ What to expect
 </div>
 
 ---
-layout: cover
+layout: section
 ---
 
 # History
@@ -249,7 +262,7 @@ You inherit the trade-offs of that category.
 -->
 
 ---
-layout: cover
+layout: section
 ---
 
 # microVMs & unikernels
@@ -449,7 +462,7 @@ Firecracker trims the distro modules but not the core
 
 <v-click>
 
-![](/fork_meme.jpg)
+<img src="/fork_meme.jpg" alt="Fork and exec meme" class="rounded-lg" />
 
 </v-click>
 
@@ -519,7 +532,7 @@ The next generation of serverless platforms runs more than a function.
 
 <v-click>
 
-***
+<hr class="my-4" />
 
 #### Databases with
 
@@ -533,12 +546,12 @@ The next generation of serverless platforms runs more than a function.
 
 <v-click>
 
-![](https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHE4MHJ4OWoxYXFldnVwZGl4aml2ZmRlOW5oamw1eDJkcWt4a3ZxMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZhESFK96NxbuO1yDgy/giphy.gif)
+<img src="https://media4.giphy.com/media/v1.Y2lkPTc5MGI3NjExcHE4MHJ4OWoxYXFldnVwZGl4aml2ZmRlOW5oamw1eDJkcWt4a3ZxMiZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/ZhESFK96NxbuO1yDgy/giphy.gif" alt="I always dreamed of seeing the future" class="rounded-lg" />
 
 </v-click>
 
 ---
-layout: cover
+layout: section
 ---
 
 # Demo

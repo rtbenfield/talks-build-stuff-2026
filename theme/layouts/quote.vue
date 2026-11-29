@@ -5,3 +5,13 @@
     </div>
   </div>
 </template>
+
+<style scoped>
+.slidev-layout {
+  @apply grid h-full;
+
+  :deep(h1 + p) {
+    @apply mt-2;
+  }
+}
+</style>

@@ -9,12 +9,14 @@
 
 .slidev-layout {
   @apply relative;
+  /* Own stacking context so the stripe below can sit behind slide content. */
+  isolation: isolate;
 
   h1, h2, h3, h4, h5, h6 {
     font-family: var(--font-heading);
   }
 
-  &:not(.cover)::before {
+  &:not(.cover, .image)::before {
     @apply bg-brand-stripes-v;
     content: '';
     position: absolute;
@@ -24,6 +26,10 @@
     height: 3rem;
     transform: rotate(-16deg);
     pointer-events: none;
+    z-index: -1;
+    /* Softened accent: partly transparent, fading in from the left end. */
+    opacity: 0.7;
+    mask-image: linear-gradient(to right, transparent, black 45%);
   }
 
   h1 + p {
@@ -60,44 +66,5 @@
 
   h6:not(.opacity-100) {
     @apply opacity-40;
-  }
-}
-
-.slidev-layout.cover,
-.slidev-layout.intro {
-  @apply h-full grid;
-
-  h1 {
-    @apply text-6xl leading-20;
-  }
-}
-
-
-.slidev-layout.fact {
-  @apply text-center grid h-full;
-  h1 {
-    @apply text-8xl font-700;
-  }
-  h1 + p {
-    @apply font-700 text-2xl;
-  }
-}
-.slidev-layout.statement {
-  @apply text-center grid h-full;
-
-  h1 {
-    @apply text-6xl font-700;
-  }
-}
-.slidev-layout.quote {
-  @apply grid h-full;
-
-  h1 + p {
-    @apply mt-2;
-  }
-}
-.slidev-layout.section {
-  h1 {
-    @apply text-6xl font-500 leading-20;
   }
 }

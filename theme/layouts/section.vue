@@ -6,3 +6,11 @@
     </div>
   </div>
 </template>
+
+<style scoped>
+.slidev-layout {
+  :deep(h1) {
+    @apply text-6xl font-500 leading-20;
+  }
+}
+</style>

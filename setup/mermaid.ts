@@ -78,6 +78,15 @@ export default defineMermaidSetup((): ReturnType<MermaidSetup> => {
         color: var(--diagram-cluster-text, #0b1120) !important;
         fill: var(--diagram-cluster-text, #0b1120) !important;
       }
+      /* Labels are measured before the Sora webfont finishes loading, so the
+         foreignObject box can end up a few px narrower than the rendered
+         text. Let it overflow rather than clip the last glyph. */
+      foreignObject, .label foreignObject > div {
+        overflow: visible !important;
+      }
+      .nodeLabel, .cluster-label span {
+        white-space: nowrap;
+      }
       .edgePath .path {
         stroke-width: 2px;
       }
