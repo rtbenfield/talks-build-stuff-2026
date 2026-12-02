@@ -551,6 +551,51 @@ The next generation of serverless platforms runs more than a function.
 </v-click>
 
 ---
+layout: fact
+---
+
+# 250,000+
+
+databases on about 20 servers
+
+<div class="flex flex-wrap justify-center gap-3 mt-10 text-lg">
+<v-clicks>
+
+<div class="px-4 py-2 rounded-lg border border-current/20">🇲🇨 Monaco</div>
+<div class="px-4 py-2 rounded-lg border border-current/20">🇱🇮 Liechtenstein</div>
+<div class="px-4 py-2 rounded-lg border border-current/20">🇸🇲 San Marino</div>
+<div class="px-4 py-2 rounded-lg border border-current/20">🇦🇩 Andorra</div>
+<div class="px-4 py-2 rounded-lg border border-current/20">🇻🇦 Vatican City</div>
+<div class="px-4 py-2 rounded-lg border-2" style="border-color: var(--brand-blue)">🎨 Republic of Užupis</div>
+
+</v-clicks>
+</div>
+
+<v-click>
+
+<div class="mt-8 text-2xl">…and still <strong>dozens each</strong> for every person at Build Stuff</div>
+
+</v-click>
+
+::citation::
+Prisma Postgres production metrics, Dec 2026 (rounded) · Populations: 2025 estimates
+
+<!--
+We run over a quarter of a million databases on about 20 servers.
+
+- [click] That's a private, isolated database for every resident of Monaco,
+- [click] Liechtenstein,
+- [click] San Marino,
+- [click] Andorra,
+- [click] and the Vatican, combined.
+- [click] Throw in the Republic of Užupis while you're at it.
+- [click] And we'd still have enough left over to give every person at this conference dozens of databases of their own.
+
+Math check: ~39k + 40k + 34k + 83k + 1k + 7k ≈ 204k. 250k leaves ~46k, ~40 per attendee at ~1,100 attendees.
+Re-check the fleet count before the talk: the line holds while it stays above ~230k.
+-->
+
+---
 layout: section
 ---
 
@@ -739,6 +784,54 @@ either...
 - Cold starts vary by provider implementation
 
 The best is something that feels serverful but is actually serverless
+-->
+
+---
+layout: statement
+---
+
+# What happens next
+
+<div class="flex flex-col gap-4 mt-10 text-2xl">
+<v-clicks>
+
+<div>A hundred AI agents for every developer</div>
+<div>Each with its own sandbox, database, and memory</div>
+<div>Idle can't cost <strong>83%</strong> anymore</div>
+<div>49 of 50 asleep, waking <strong>faster than you can react</strong></div>
+
+</v-clicks>
+</div>
+
+<!--
+Here's what happens next.
+
+- [click] Every AI agent wants its own sandbox, its own database, its own memory. When there are a hundred agents for every developer...
+- [click] ...each one needs real isolation and real state.
+- [click] You can't afford a world where idle costs 83%.
+- [click] You need one where 49 out of 50 workloads are asleep, and they wake up faster than you can react.
+
+That's the bet we've made with Prisma Postgres and Prisma Compute.
+-->
+
+---
+layout: statement
+---
+
+# Kubernetes scales to zero by <span class="opacity-60">forgetting</span>.
+
+<v-click>
+
+# The next generation of the cloud scales to zero by <span style="color: var(--brand-blue)">remembering</span>.
+
+</v-click>
+
+<!--
+Kubernetes scales to zero by forgetting.
+
+[click] The next generation of the cloud scales to zero by remembering.
+
+(Pause. Let it land. Then thank the audience.)
 -->
 
 ---
